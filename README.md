@@ -14,6 +14,15 @@ and [many other providers](https://openid.net/certification/#OPENID-OP-P).
 
 API documentation and examples are available on [docs.rs](https://docs.rs/openidconnect).
 
+> **Fork notice:** this is the `jiff` branch of
+> [brianmacy/openidconnect-rs](https://github.com/brianmacy/openidconnect-rs), a fork of
+> [ramosbugs/openidconnect-rs](https://github.com/ramosbugs/openidconnect-rs) that replaces an
+> unmaintained date/time dependency
+> ([RUSTSEC-2026-0543](https://rustsec.org/advisories/RUSTSEC-2026-0543)) with
+> [`jiff`](https://crates.io/crates/jiff) and depends on the matching
+> [brianmacy/oauth2-rs](https://github.com/brianmacy/oauth2-rs) fork. Timestamps in the public API
+> are `jiff::Timestamp`. It is not published to crates.io. See [FORK.md](FORK.md) for details.
+
 ## Minimum Supported Rust Version (MSRV)
 
 The MSRV for *4.1* and newer releases of this crate is Rust **1.88**.
